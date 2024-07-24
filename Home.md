@@ -6,6 +6,7 @@ This page will be updated with more details later.
 - Hidive_Splitter.py
 - P-Proper_Stutter.py
 - Regex_Stuff.py
+- Generate scxvid keyframes
 - [TPP](https://github.com/IONI0/Prass) with settings I've included on that page
 - Sign_DeOverlap.py
 - Overlap_Blue.py
